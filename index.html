@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090511">
+<title>GAMING SHAKO — The Future of Gaming</title>
+<style>
+:root{--bg:#080510;--panel:#100b1c;--purple:#a855f7;--violet:#7027d8;--cyan:#65e8ff;--muted:#b8aec8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 15% 15%,#39205d 0,transparent 35%),radial-gradient(ellipse at 85% 65%,#20104a 0,transparent 38%),linear-gradient(135deg,#080510,#10091b 55%,#070711)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;opacity:.15;pointer-events:none;background-image:linear-gradient(#ffffff10 1px,transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px);background-size:38px 38px}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}
+.brand{font-weight:900;letter-spacing:2px;font-size:22px}.brand span{color:var(--purple);text-shadow:0 0 16px var(--purple)}
+nav{display:flex;gap:26px;color:#d7cde5;font-size:13px}nav a:hover{color:var(--cyan)}
+.menu{display:none;background:none;border:1px solid #ffffff30;color:white;padding:8px 12px;border-radius:8px}
+.hero{min-height:610px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:25px;padding:55px 0 65px}
+.kicker{color:var(--cyan);letter-spacing:4px;font-size:11px;font-weight:bold}
+h1{font-size:clamp(42px,6vw,75px);line-height:.98;margin:20px 0 18px;letter-spacing:-3px}
+h1 span{background:linear-gradient(90deg,#fff,#c38cff 60%,#65e8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:#c6bbd3;line-height:1.8;max-width:470px;font-size:15px}
+.actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{border:1px solid #b56aff;background:linear-gradient(100deg,#7725c9,#a43be7);color:white;border-radius:7px;padding:13px 21px;font-weight:bold;cursor:pointer;box-shadow:0 0 22px #8b31e966}
+.btn.alt{background:transparent;border-color:#ffffff40;box-shadow:none}
+.art{height:420px;position:relative;display:grid;place-items:center}
+.orbit{position:absolute;width:330px;height:330px;border:2px solid #a855f7;border-radius:50%;box-shadow:0 0 25px #a855f7, inset 0 0 25px #a855f755;transform:rotate(-18deg)}
+.orbit:before,.orbit:after{content:"";position:absolute;inset:22px;border:1px solid #65e8ff99;border-radius:50%;transform:rotate(55deg) scaleX(1.25)}
+.orbit:after{inset:-22px;transform:rotate(-55deg) scaleY(.7);border-color:#a855f799}
+warrior{display:block}
+.core{position:relative;width:230px;height:300px;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 0 25px #a855f7)}
+.helmet{width:150px;height:190px;position:relative;background:linear-gradient(135deg,#eee 0%,#777 18%,#17131e 48%,#6e4b91 70%,#09070e);clip-path:polygon(50% 0,83% 15%,100% 47%,82% 100%,50% 85%,18% 100%,0 47%,17% 15%);border:2px solid #c99aff}
+.helmet:before{content:"";position:absolute;top:43%;left:18%;width:64%;height:15px;background:linear-gradient(90deg,#a855f7,#fff,#a855f7);box-shadow:0 0 18px #c18aff}
+.helmet:after{content:"";position:absolute;top:5%;left:44%;width:12%;height:90%;background:#ffffff24;transform:skew(-12deg)}
+.shoulder{position:absolute;bottom:8px;width:220px;height:105px;background:linear-gradient(120deg,#16121f,#70617e,#17121f);clip-path:polygon(20% 0,80% 0,100% 100%,0 100%);border-top:3px solid #a855f7}
+.stats{position:absolute;right:0;bottom:12px;background:#171024dd;border:1px solid #9c55d7;border-radius:12px;padding:14px 18px;box-shadow:0 0 20px #7027d866}
+.stats b{font-size:25px}.stats small{display:block;color:#b9a8c9;margin-top:4px}
+.social{position:absolute;right:0;top:30px;writing-mode:vertical-rl;color:#bda9d0;font-size:11px;letter-spacing:3px}
+.section{padding:30px 0 65px}.section-title{text-align:center;margin-bottom:28px}.section-title h2{font-size:30px;margin:8px}.section-title p{color:var(--muted)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feature,.panel{background:linear-gradient(145deg,#171024ee,#0e0a17ee);border:1px solid #a855f744;border-radius:13px;padding:23px;box-shadow:0 10px 35px #0005}
+.feature .ico{font-size:28px}.feature h3{margin:14px 0 8px}.feature p{color:var(--muted);font-size:13px;line-height:1.7}
+.account{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.panel h2{margin:0 0 9px}.hint{color:var(--muted);font-size:13px;line-height:1.6;margin-bottom:18px}
+label{display:block;font-size:12px;color:#d9cce8;margin:12px 0 6px}
+input,select{width:100%;padding:13px;background:#090712;border:1px solid #59416f;border-radius:7px;color:white;outline:none}
+input:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 12px #65e8ff33}
+.full{width:100%;margin-top:16px}.google{background:#171321;border:1px solid #706080;box-shadow:none}
+.profile-card{min-height:300px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.avatar{width:88px;height:88px;border-radius:50%;display:grid;place-items:center;font-size:36px;background:linear-gradient(135deg,#4d1b87,#b34fff);border:2px solid #d7a5ff;box-shadow:0 0 25px #a855f7;margin-bottom:14px}
+.profile-card h3{font-size:24px;margin:4px}.tag{font-size:10px;letter-spacing:3px;color:var(--cyan);margin:5px}
+.profile-details{width:100%;text-align:left;margin-top:20px;border-top:1px solid #ffffff18;padding-top:14px;color:#cbbdd9;font-size:13px;line-height:2}
+.profile-details b{color:white}
+.note{border-left:3px solid var(--purple);background:#170f25;padding:15px;color:#d9cce8;font-size:13px;line-height:1.7}
+footer{border-top:1px solid #ffffff18;text-align:center;padding:28px 10px;color:#9e91ad;font-size:12px}
+@media(max-width:760px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#100b1c;padding:20px;flex-direction:column;z-index:5}.menu{display:block}.hero{grid-template-columns:1fr;padding-top:55px;text-align:center}.lead{margin:auto}.actions{justify-content:center}.art{height:340px}.orbit{width:260px;height:260px}.core{transform:scale(.85)}.stats{right:3%}.social{right:2%}.features{grid-template-columns:1fr}.account{grid-template-columns:1fr}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#home">GAMING <span>SHAKO</span></a>
+  <nav id="nav"><a href="#home">HOME</a><a href="#features">FEATURES</a><a href="#account">CREATE PROFILE</a><a href="#contact">CONTACT</a></nav>
+  <button class="menu" onclick="document.getElementById('nav').style.display=document.getElementById('nav').style.display==='flex'?'none':'flex'">MENU ☰</button>
+</header>
+
+<main>
+<section class="hero wrap" id="home">
+  <div>
+    <div class="kicker">WELCOME TO THE NEXT LEVEL</div>
+    <h1>THE FUTURE OF<br><span>GAMING LIVES HERE</span></h1>
+    <p class="lead">Enter the world of GAMING SHAKO. Build your player identity, create your profile and become part of our gaming community.</p>
+    <div class="actions"><a class="btn" href="#account">CREATE YOUR PROFILE</a><a class="btn alt" href="#features">EXPLORE MORE</a></div>
+  </div>
+  <div class="art" aria-label="Futuristic purple gaming warrior illustration">
+    <div class="orbit"></div><div class="core"><div class="shoulder"></div><div class="helmet"></div></div>
+    <div class="social">PLAY • CONNECT • LEVEL UP</div>
+    <div class="stats"><b>GAMER</b><small>YOUR WORLD STARTS HERE</small></div>
+  </div>
+</section>
+
+<section class="section wrap" id="features">
+  <div class="section-title"><div class="kicker">ENTER THE ARENA</div><h2>YOUR GAMING UNIVERSE</h2><p>One profile. Your own gaming identity.</p></div>
+  <div class="features">
+    <article class="feature"><div class="ico">⚡</div><h3>Player Profile</h3><p>Create a personal gaming profile with your player name and selected details.</p></article>
+    <article class="feature"><div class="ico">🌌</div><h3>Neon Experience</h3><p>Enjoy a futuristic dark interface with glowing purple and cyan effects.</p></article>
+    <article class="feature"><div class="ico">🎮</div><h3>Gaming Community</h3><p>Discover the community and follow the World of Bangol Facebook page.</p></article>
+  </div>
+</section>
+
+<section class="section wrap" id="account">
+  <div class="section-title"><div class="kicker">PLAYER REGISTRATION</div><h2>CREATE YOUR IDENTITY</h2><p>Make your own GAMING SHAKO profile.</p></div>
+  <div class="account">
+    <div class="panel">
+      <h2>⚔ Create Profile</h2>
+      <p class="hint">Fill in the details you want to use for your player profile. School and best-friend details stay on this device and are not shown on the public profile.</p>
+      <form id="profileForm">
+        <label for="playerName">Player Name *</label><input id="playerName" maxlength="30" placeholder="Enter your gaming name" required>
+        <label for="school">School (private / optional)</label><input id="school" maxlength="70" placeholder="Your school">
+        <label for="friend">Best Friend (private / optional)</label><input id="friend" maxlength="40" placeholder="Your best friend's name">
+        <label for="gender">Gender (optional)</label><select id="gender"><option value="">Prefer not to say</option><option>Male</option><option>Female</option><option>Other</option></select>
+        <label for="year">Year (optional)</label><input id="year" type="number" min="2000" max="2099" placeholder="e.g. 2026">
+        <button class="btn full" type="submit">SAVE MY GAMING PROFILE</button>
+      </form>
+      <button class="btn google full" type="button" id="googleBtn">G  CONTINUE WITH GOOGLE</button>
+      <p class="hint" style="margin:12px 0 0">Google sign-in is a demo button until Firebase Authentication is connected. Never type your Gmail password into this page.</p>
+    </div>
+    <div class="panel profile-card" id="playerCard">
+      <div class="avatar">🎮</div><div class="tag">GAMING SHAKO PLAYER</div>
+      <h3 id="displayName">YOUR PLAYER NAME</h3>
+      <p class="hint">Your profile preview will appear here.</p>
+      <div class="profile-details">
+        <div><b>Player:</b> <span id="displayPlayer">Not set</span></div>
+        <div><b>Year:</b> <span id="displayYear">—</span></div>
+        <div><b>Member:</b> <span>GAMING SHAKO</span></div>
+      </div>
+      <button class="btn alt full" id="logoutBtn" type="button">CLEAR THIS DEVICE'S PROFILE</button>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap" id="contact">
+  <div class="panel">
+    <h2>📢 NOTE — WORLD OF BANGOL</h2>
+    <p class="hint">World of Bangol is my Facebook page. Please follow me and support the page!</p>
+    <div class="note">Contact Gmail: <a href="mailto:bjangaming@gmail.com">bjangaming@gmail.com</a><br>Facebook page link can be added here when you provide its exact URL.</div>
+  </div>
+</section>
+</main>
+<footer>© 2026 GAMING SHAKO · PLAY • CONNECT • LEVEL UP</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+function renderProfile(data){
+  $('displayName').textContent = data.name;
+  $('displayPlayer').textContent = data.name;
+  $('displayYear').textContent = data.year || '—';
+}
+$('profileForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const data = {
+    name:$('playerName').value.trim(),
+    school:$('school').value.trim(),
+    friend:$('friend').value.trim(),
+    gender:$('gender').value,
+    year:$('year').value
+  };
+  if(!data.name) return;
+  try {
+    localStorage.setItem('gamingShakoProfile', JSON.stringify(data));
+    renderProfile(data);
+    alert('Your profile has been saved on this device!');
+  } catch(err) {
+    alert('Could not save the profile in this browser.');
+  }
+});
+$('logoutBtn').addEventListener('click', () => {
+  localStorage.removeItem('gamingShakoProfile');
+  $('profileForm').reset();
+  renderProfile({name:'YOUR PLAYER NAME',year:''});
+  $('displayPlayer').textContent='Not set';
+});
+$('googleBtn').addEventListener('click', () => {
+  alert('Google sign-in is not connected yet. Firebase Authentication setup is required.');
+});
+try {
+  const saved = localStorage.getItem('gamingShakoProfile');
+  if(saved) renderProfile(JSON.parse(saved));
+} catch(e) {}
+</script>
+</body>
+</html>
